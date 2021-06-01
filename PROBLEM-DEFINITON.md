@@ -7,7 +7,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 | --------------- | --------------- |
 | USER 01 | TEACHERS| 
 | USER 02 | CHILDREN|
-### TASK B1- QUESTION AND ANSWER
+### TASK B1- QUESTION AND ANSWER (TEACHERS)
 |SL.NO| QUESTION | ANSWER | OBJECTIVE/CONSTRAINTS/FUNCTION|
 |-----|----------|--------|-------------------------------|
 | 1. |Which musical instrument should the robot play?|We want the robot to play the Maracas. |Function|
