@@ -24,5 +24,45 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 | 10.| How many tunes do you want us to add in the robot?|We want  you to add around 5 to 6 tunes|constraint|
 | 11.|What additional Features you want us to take in preference while designing the Robot?|The robot should look attractive to childrens and should not have any sharp edges|Objective|
 
+OBJECTIVE
+|NUMBER| OBJECTIVE |
+|------|-----------|
+|1.|Robot should play maracas |
+|2.|Robot should be stationary|
+|3.|Robot should run on Battery |
+|4.|Robot should be attractive|
+|5.|Robot should not have any sharp edges|
+
+
+CONSTRAINTS
+|NUMBER|CONSTRAINTS|
+|------|-----------|
+|1.|It should be within 5kg.|
+|2.|As our music room is small we would prefer the machine to be within 2ftx2ft.|
+|3.|   The bot should be within Rs.4000|
+|4.|  Minimum of 50 minutes.|
+|5.|  We want  you to add around 5 to 6 tunes.|
+
+FUNCTIONS
+|NUMBER|FUNCTIONS|
+|------|---------|
+|1.|It must be easy to operate and user friendly.|
+|2.| It must also be able to control wirelessly.|
+|3.| We want to add the child lock as the students may misuse in the absence of the instructor.|
+|4.|We want it to work with the voice commands.|
+|5.|we want the robot to give a notification when the time limit is reached.|
+
+### TASK E-FUNCTIONS
+|SL.NO|FUNCTIONS|USER|COMMON/UNIQUE|
+|-----|---------|----|-------------|
+|1.|We want the robot to turn off Automatically after a time.| Teacher| unique|
+|2.|It must also be able to control wirelessly.| Teacher| unique|
+|3.|We want to add the child lock as the students may misuse in the absence of the instructor.| Teacher| unique|
+|4.| We want it to work with the voice commands.| Teacher| unique|
+|5.|we want the robot to give a notification when the time limit is reached.| Teacher| unique|
+|6.|Robots can't play games with children.| children| unique|
+|7.|RObot does not tell story.| Children| unique|
+
+
 
 
