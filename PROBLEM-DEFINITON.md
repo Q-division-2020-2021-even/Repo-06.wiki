@@ -22,8 +22,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |||We want it to work with the voice commands|Function|
 |||we want the robot to give a notification when the time limit is reached.|Function|
 | 10.| How many tunes do you want us to add in the robot?|We want  you to add around 5 to 6 tunes|constraint|
-| 11.|What additional Features you want us to take in preference while designing the Robot?|The robot should look attractive to childrens and 
-should not have any sharp edges.|Objective|
+| 11.|What additional Features you want us to take in preference while designing the Robot?|The robot should look attractive to childrens and should not have any sharp edges|Objective|
 
 
 
