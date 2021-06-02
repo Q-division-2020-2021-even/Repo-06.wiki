@@ -1,4 +1,4 @@
-#  1.Problem Definition
+![](file:///C:/Users/Adarsh/Pictures/OFF.jpg)#  1.Problem Definition
 ## Need statement:
 A school in Hubballi wishes to set up a musical instruments room. To build craze among little kids, the school is looking for some robots that can play musical instruments and entertain the kids.
 ### TASK A-IDENTIFYING USERS
