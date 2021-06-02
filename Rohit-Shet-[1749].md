@@ -14,5 +14,22 @@ Roll No:-1749
 [Guitar Robot](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1079025024.webp%3Fmw%3D800%26mh%3D585&imgrefurl=https%3A%2F%2Fvimeo.com%2F520963290&tbnid=QBWXo74AeCUQkM&vet=12ahUKEwj52fPD6u7wAhU703MBHR2XBuEQMygBegQIARA-..i&docid=ef6viCIK1KEh3M&w=787&h=576&itg=1&q=Solenoid%20Shuffle%20-%20guitar%20robot%20-%20Arduino&ved=2ahUKEwj52fPD6u7wAhU703MBHR2XBuEQMygBegQIARA-)
 ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1079025024.webp%3Fmw%3D800%26mh%3D585&imgrefurl=https%3A%2F%2Fvimeo.com%2F520963290&tbnid=QBWXo74AeCUQkM&vet=12ahUKEwj52fPD6u7wAhU703MBHR2XBuEQMygBegQIARA-..i&docid=ef6viCIK1KEh3M&w=787&h=576&itg=1&q=Solenoid%20Shuffle%20-%20guitar%20robot%20-%20Arduino&ved=2ahUKEwj52fPD6u7wAhU703MBHR2XBuEQMygBegQIARA-)
 
+### Q1: List the similarities between the information you gathered with that of your friends?
 
 
+
+●	I think my teammate Pratham and I gathered the similar information
+
+●	According to me Guitar Robot & Robot violinist are of similar function they both uses motors to play instrument
+
+●	And with other teammates I found that mechanical & electrical components used are similar.
+
+●	I think most of all our robots include programming and Arudino.
+
+### Q2: What new information you learn from this team discussion? 
+
+●	I get to know information collected by my teammates.
+
+●	 And we discussed our problem statement on how to modify these robots and my teammates shared their ideas and me discussed my idea.
+
+●	I get to know what are basic steps to build robots, What are components we need to use.
