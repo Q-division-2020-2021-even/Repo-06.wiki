@@ -6,15 +6,16 @@ Table 6: List of all the identified functions
 
 |Sl. no. | Functions | 
 |--------|-----------| 
-|1.|Hold the tambourine| 
-|2.|Ask for the tune to be played| 
-|3.|Take the user input| 
-|4.|Display the current tune| 
-|5.|Indicate the tune playing|  
-|6.|Tap the tambourine with beats for selected tune | 
-|7.|Coordinate the jingle with the beat| 
-|8.|Stop the taping once tune play time completion| 
-|9.|Alert the user about completion of the selected tune| 
+|1.|HOLD THE MARACAS| 
+|2.|SHAKE THE MARACAS|
+|3.|ASK FOR THE TUNE TO BE PALYED| 
+|4.|TAKE USER INPUT| 
+|5.|DISPALY CURRENT TUNE| 
+|6.|Indicate the tune playing|  
+|7.|TAKE INPUT FOR ENABLING CHILD LOCK OPTION AND LOCK ALL THE FUNCTIONS | 
+|8.|TAKE INPUT FOR DIS-ABLING CHILD LOCK OPTION AND UNLOCK ALL THE FUNCTIONS| 
+|9.|INSTALL A TIMER AND SET TIME LIMIT AS INTIMATED BY THE USER| 
+|10.|NOTIFY WHEN TIME LIMIT IS REACHED.| 
 
  
 
@@ -24,11 +25,11 @@ Table 6: List of all the identified functions
 
 ### 2.2.1 Sub systems Identified 
 
-1. Tambourine Handling Unit 
+1. PLAYING MARACAS 
 
-2. User Interaction Unit 
+2. User Interaction 
 
-3. Indicating Unit 
+3. Indicating  
 
 4. Casing 
 
