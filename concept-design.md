@@ -21,7 +21,7 @@ Table 6: List of all the identified functions
 
 ## 3.2 Function Tree 
 
-<a href="https://ibb.co/kyxPp1B"><img src="https://i.ibb.co/j5TjdRf/FUNCTION-TREE-IMG.jpg" alt="FUNCTION-TREE-IMG" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free image hosting</a><br />
+<a href="https://ibb.co/kyxPp1B"><img src="https://i.ibb.co/j5TjdRf/FUNCTION-TREE-IMG.jpg" alt="FUNCTION-TREE-IMG" border="0"></a><br /><a target='_blank' href=
 
 ### 2.2.1 _Sub systems Identified_
 
