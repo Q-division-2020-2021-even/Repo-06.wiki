@@ -37,4 +37,11 @@ Table 6: List of all the identified functions
 
 ![](https://i.imgur.com/rkPOEXr.png) 
 
+# CONCEPT 1
+<a href="https://ibb.co/5GhTGrG"><img src="https://i.ibb.co/PFGxFcF/Nikhil-img-1733.jpg" alt="Nikhil-img-1733" border="0"></a>
+
+
+# CONCEPT 2
+<a href="https://ibb.co/xz6vQ5J"><img src="https://i.ibb.co/XFtBTJS/Pratham-img-1736.jpg" alt="Pratham-img-1736" border="0"></a>
+
  
