@@ -34,7 +34,7 @@ Table 6: List of all the identified functions
 4. **CASING**
 
 ## 3.3 Morphological Chart
-
+<a href="https://ibb.co/GVdjcst"><img src="https://i.ibb.co/sFgry56/Whats-App-Image-2021-06-13-at-5-02-03-PM.jpg" alt="Whats-App-Image-2021-06-13-at-5-02-03-PM" border="0"></a>
 
 # CONCEPT 1
 <a href="https://ibb.co/5GhTGrG"><img src="https://i.ibb.co/PFGxFcF/Nikhil-img-1733.jpg" alt="Nikhil-img-1733" border="0"></a>
