@@ -1,3 +1,4 @@
+# Prasad Kalgutkar , Roll no :1766
 |SL.No| Link Address | Product Features | Mechanical Components | Electronic Components |
 |-----|--------------|------------------|-----------------------|-----------------------|
 |1|https://youtu.be/LPc7RGaqM6M | Paper Piano with Arduino:-This is a simple project using an Arduino, a drawn keyboard using lead pencil, a paper, and a speaker.|arduino  , wire , cardboard , wire stripper , wire cutter , glue gun  , paper clip , pencil | Male-to-male jumper wire  , Bread board  , Arduino Uno board  , Resistor 1M ohm , speaker |
