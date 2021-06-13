@@ -21,21 +21,20 @@ Table 6: List of all the identified functions
 
 ## 3.2 Function Tree 
 
-![](https://imgur.com/DSYKXGu.png) 
 
-### 2.2.1 Sub systems Identified 
 
-1. PLAYING MARACAS 
+### 2.2.1 _Sub systems Identified_
 
-2. User Interaction 
+1. **PLAYING MARACAS** 
 
-3. Indicating  
+2. **USER INTERACTION**
 
-4. Casing 
+3. **INDICATION**
 
-## 3.3 Morphological Chart 
+4. **CASING**
 
-![](https://i.imgur.com/rkPOEXr.png) 
+## 3.3 Morphological Chart
+
 
 # CONCEPT 1
 <a href="https://ibb.co/5GhTGrG"><img src="https://i.ibb.co/PFGxFcF/Nikhil-img-1733.jpg" alt="Nikhil-img-1733" border="0"></a>
