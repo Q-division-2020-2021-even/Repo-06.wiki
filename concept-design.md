@@ -5,25 +5,15 @@
 Table 6: List of all the identified functions 
 
 |Sl. no. | Functions | 
-
-|---------|--------------| 
-
+|--------|-----------| 
 |1.|Hold the tambourine| 
-
 |2.|Ask for the tune to be played| 
-
 |3.|Take the user input| 
-
 |4.|Display the current tune| 
-
 |5.|Indicate the tune playing|  
-
 |6.|Tap the tambourine with beats for selected tune | 
-
 |7.|Coordinate the jingle with the beat| 
-
 |8.|Stop the taping once tune play time completion| 
-
 |9.|Alert the user about completion of the selected tune| 
 
  
